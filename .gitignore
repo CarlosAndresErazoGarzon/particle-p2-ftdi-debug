@@ -1,0 +1,18 @@
+# Particle/Build artifacts
+target/
+*.bin
+*.elf
+*.hex
+*.lst
+*.map
+*.o
+*.d
+commands.md
+*.crc_block
+*.no_crc
+
+# VSCode
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+.DS_Store

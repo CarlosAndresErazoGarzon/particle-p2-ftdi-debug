@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Attach to P2 (KM4)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "external",
+            "gdbTarget": "localhost:3334",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/target/5.9.0/p2/programmer.elf",
+            "gdbPath": "/usr/bin/gdb-multiarch", 
+            "objdumpPath": "/usr/bin/arm-none-eabi-objdump",
+            "nmPath": "/usr/bin/arm-none-eabi-nm",
+            "showDevDebugOutput": "raw",
+            "device": "RTL872x",
+            "postAttachCommands": [
+                "stop" 
+            ],
+            "swoConfig": { "enabled": false },
+            "rttConfig": { "enabled": false }
+        }
+    ]
+}
